@@ -1,0 +1,15 @@
+"Parameter","Tunnel_LeakyFeeder_S1","Tunnel_CRAN_RRH_S2","BoardingGate_MacroOnly_Outdoor","BoardingGate_IndoorDAS_S1","BoardingGate_SmallCell_S3"
+"Carrier Frequency (MHz)",1800,1800,1800,1800,2300
+"Tx Power at Antenna Port (dBm)",43,43,46,30,24
+"Tx Antenna / Leaky-Feeder Gain (dBi)",2,7,17,3,4
+"Cable / Combiner / Coupling Loss (dB)",18,3,3,8,1.5
+"EIRP (dBm)",27,47,60,25,26.5
+"Propagation Distance (m)",35,300,900,45,35
+"Free-Space / Guide Path Loss (dB)",58.4,75.2,96.6,70.6,70.6
+"Glass/Concrete Penetration or Body Loss (dB)",8,8,22,6,4
+"Shadow Fading Margin (dB)",8,8,10,6,5
+"Rx Antenna Gain (dBi)",0,0,0,0,0
+"Received Signal Level RSL (dBm)",-47.4,-44.2,-68.6,-57.6,-53.1
+"Thermal Noise + NF (-174 + 10log10(BW) + NF) (dBm)",-96.2,-96.2,-96.2,-96.2,-96.2
+"Required Rx Sensitivity (QPSK 1/2) (dBm)",-92,-92,-92,-92,-92
+"Link Margin (dB)",44.6,47.8,23.4,34.4,38.9

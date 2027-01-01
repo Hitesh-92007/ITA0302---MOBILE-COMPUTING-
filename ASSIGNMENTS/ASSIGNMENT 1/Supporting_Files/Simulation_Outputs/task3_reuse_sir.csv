@@ -1,0 +1,4 @@
+"Solution","Zone","N","R_km","D_km","D_over_R","PathLoss_Exp","Interferers_i0","Raw_SIR_dB","CoMP_or_ICIC_Gain_dB","Effective_SINR_dB"
+"S1: Macro (900/1800) + DAS","Expressway Macro (N=4, 3-sec)",4,1.6,5.54256258422041,3.46410161513775,3.5,2,15.8753718491936,0,15.8753718491936
+"S2: C-RAN Expressway + Terminal RRH","Expressway C-RAN (N=3, CoMP/FFR)",3,1.2,3.6,3,3.5,2,13.6889439585484,4.5,18.1889439585484
+"S3: Macro Overlay + Neutral Small Cells","Indoor Neutral Small Cells (N=4, wall-iso)",4,0.065,0.225166604983954,3.46410161513775,3,2,13.1774187340746,2,15.1774187340746

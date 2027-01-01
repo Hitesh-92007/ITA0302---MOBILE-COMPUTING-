@@ -1,0 +1,7 @@
+"Test_Case","Solution","Roamers_Burst","RACH_Attempt_Rate_ps","RACH_Collision_Pct","Reg_Queue_Delay_ms","Attach_Success_Within_60s_Pct"
+"TC2_Gate_1Flight_400Roamers","S1",400,18.7,18.81,1535,86.7
+"TC2_Gate_1Flight_400Roamers","S2",400,18.7,4.52,371.1,96.83
+"TC2_Gate_1Flight_400Roamers","S3",400,18.7,1.04,80.3,99.27
+"TC2_Gate_3Flight_1200Roamers","S1",1200,56,46.47,1535,55.61
+"TC2_Gate_3Flight_1200Roamers","S2",1200,56,12.97,1527,81.38
+"TC2_Gate_3Flight_1200Roamers","S3",1200,56,3.08,236.2,97.85

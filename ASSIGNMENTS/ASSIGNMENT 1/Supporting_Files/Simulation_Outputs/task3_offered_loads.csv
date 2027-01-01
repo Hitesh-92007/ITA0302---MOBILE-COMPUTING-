@@ -1,0 +1,5 @@
+"Users","Voice_Offered_Erl","Emerg_Offered_Erl","Total_Offered_Erl","Airport_Voice_Erl","Expressway_Voice_Erl","Data_DL_Demand_Mbps","Data_UL_Demand_Mbps","Roamer_Count"
+5000,200,5,205,150,50,1250,596,1750
+20000,800,20,820,600,200,5000,2096,7000
+50000,2000,50,2050,1500,500,12500,5096,17500
+1e+05,4000,100,4100,3000,1000,25000,10096,35000

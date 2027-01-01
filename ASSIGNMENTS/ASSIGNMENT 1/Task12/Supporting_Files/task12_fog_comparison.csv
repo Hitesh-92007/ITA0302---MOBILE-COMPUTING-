@@ -1,0 +1,9 @@
+"Metric","Original_Normal_50k","Original_Fog_CoreDown","Modified_Redesigned_Solution"
+"Int'l Terminal Offered Voice Load (Erlangs)",900,3500,2275
+"Active Cells in Int'l Terminal",28,28,40
+"Traffic Channels per Cell (TCE)",48,48,72
+"Offered Load per Cell (Erlangs)",32.14,125,56.88
+"Voice Call Blocking Probability (%)",0.194,62.08,0.753
+"Emergency Call Success Rate (%)",99.95,61.4,99.92
+"Mean Call Setup Delay (ms)",185,2480,340
+"Control-Plane Signalling Load (msg/s)",410,1850,620

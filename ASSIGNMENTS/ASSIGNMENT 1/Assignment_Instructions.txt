@@ -1,0 +1,5 @@
+SIMATS ENGINEERING - ITA0302 (ITA03) MOBILE COMPUTING - ASSIGNMENT 1 (CO1)
+Student: HITESH C | Register No: 192524005 | Total Marks: 50
+Scenario: International Airport (35 flights/hr, 40 km^2) + 24 km Expressway (120 km/h) + 2.5 km Tunnel.
+User Growth: 5,000 -> 20,000 -> 50,000 -> 100,000 concurrent users.
+Tasks 1-11 (42 Marks) + Task 12 Design Challenge: Fog Delay (25,000 stranded 6 hrs) + Core Failure (300 km backup) (8 Marks).

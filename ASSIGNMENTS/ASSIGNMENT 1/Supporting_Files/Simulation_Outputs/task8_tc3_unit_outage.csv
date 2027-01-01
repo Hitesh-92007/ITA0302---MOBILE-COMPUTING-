@@ -1,0 +1,4 @@
+"Test_Case","Solution","Normal_Blocking_Pct","Outage_Blocking_Pct","Normal_Throughput_Mbps","Outage_Throughput_Mbps","Throughput_Drop_Pct"
+"TC3_Single_Unit_Outage_50k","S1",48.101,57.25,0.191,0.175,8.38
+"TC3_Single_Unit_Outage_50k","S2",30.353,34.839,0.37,0.353,4.59
+"TC3_Single_Unit_Outage_50k","S3",1.799,5.48,0.558,0.494,11.47

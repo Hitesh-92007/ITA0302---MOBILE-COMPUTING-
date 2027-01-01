@@ -1,0 +1,13 @@
+"Users","Solution","Solution_Label","Sim_Blocking_Pct","Sim_Access_Delay_ms","Sim_HO_Success_Pct","Sim_Throughput_Mbps","Sim_Channel_Util_Pct"
+5000,"S1","S1 (Macro + Indoor DAS)",0,43.02,92.25,2.126,18.87
+5000,"S2","S2 (C-RAN BBU Hub + RRH)",0,34.36,99.25,4.056,11.89
+5000,"S3","S3 (Neutral Small Cells + Local Core)",0,21.15,99,6.301,6.62
+20000,"S1","S1 (Macro + Indoor DAS)",0.55,46.84,84.5,0.503,71.89
+20000,"S2","S2 (C-RAN BBU Hub + RRH)",0,35.44,99.75,0.967,53.25
+20000,"S3","S3 (Neutral Small Cells + Local Core)",0,21.52,99,1.513,29.11
+50000,"S1","S1 (Macro + Indoor DAS)",47.174,105.22,60,0.191,93.5
+50000,"S2","S2 (C-RAN BBU Hub + RRH)",30.02,38.68,99.25,0.371,84.44
+50000,"S3","S3 (Neutral Small Cells + Local Core)",1.153,21.92,99.5,0.557,73.4
+1e+05,"S1","S1 (Macro + Indoor DAS)",70.039,296.25,21,0.094,98.85
+1e+05,"S2","S2 (C-RAN BBU Hub + RRH)",56.765,54.23,98.75,0.181,90.17
+1e+05,"S3","S3 (Neutral Small Cells + Local Core)",23.997,22.82,99.25,0.267,94.56

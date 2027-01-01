@@ -1,0 +1,4 @@
+"Test_Case","Solution","Overlap_Zone_m","Mean_Dwell_Time_s","Mean_HO_Time_s","Mean_Tunnel_SINR_dB","HO_Success_Pct"
+"TC1_Tunnel_120kmh","S1",55,1.65,1.47,11.21,69.3
+"TC1_Tunnel_120kmh","S2",80,2.4,1.317,16.79,100
+"TC1_Tunnel_120kmh","S3",75,2.25,1.149,14.54,100

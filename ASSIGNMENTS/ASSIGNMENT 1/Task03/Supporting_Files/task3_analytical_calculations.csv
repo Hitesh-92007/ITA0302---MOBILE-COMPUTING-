@@ -1,0 +1,13 @@
+"Users","Solution","Solution_Label","Airport_Sector_Erl","Road_Sector_Erl","Req_Ch_Airport_Sec","Req_Ch_Road_Sec","Prov_Ch_Airport_Sec","Prov_Ch_Road_Sec","Calc_Blocking_Pct","Calc_Util_Pct","Calc_Throughput_Mbps"
+5000,"S1","S1 (Macro + Indoor DAS)",20.25,2.5,29,7,96,44,0,17.24,2.153
+5000,"S2","S2 (C-RAN BBU Hub + RRH)",11.25,1.84,18,6,76,56,0,11.92,4.081
+5000,"S3","S3 (Neutral Small Cells + Local Core)",3.89,2.23,9,6,48,48,0,7.25,6.296
+20000,"S1","S1 (Macro + Indoor DAS)",81,10,93,17,96,44,0.862,68.24,0.538
+20000,"S2","S2 (C-RAN BBU Hub + RRH)",45,7.35,56,13,76,56,0.001,47.69,1.02
+20000,"S3","S3 (Neutral Small Cells + Local Core)",15.58,8.93,23,15,48,48,0,28.99,1.574
+50000,"S1","S1 (Macro + Indoor DAS)",202.5,25,217,34,96,44,39.771,88.52,0.215
+50000,"S2","S2 (C-RAN BBU Hub + RRH)",112.5,18.38,126,26,76,56,25.545,81.41,0.408
+50000,"S3","S3 (Neutral Small Cells + Local Core)",38.94,22.32,49,31,48,48,1.734,71.07,0.63
+1e+05,"S1","S1 (Macro + Indoor DAS)",405,50,420,61,96,44,61.944,97.87,0.108
+1e+05,"S2","S2 (C-RAN BBU Hub + RRH)",225,36.76,240,47,76,56,49.851,90.91,0.204
+1e+05,"S3","S3 (Neutral Small Cells + Local Core)",77.88,44.64,90,55,48,48,31.877,94.44,0.315
